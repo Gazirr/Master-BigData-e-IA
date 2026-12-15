@@ -1,0 +1,6 @@
+.venv_spark/
+*.parquet
+*.csv
+__pycache__/
+.ipynb_checkpoints/
+~$*
